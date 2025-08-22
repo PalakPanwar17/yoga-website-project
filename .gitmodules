@@ -1,0 +1,3 @@
+[submodule "stretch-project"]
+	path = stretch-project
+	url = https://github.com/AyushSaxena2912/stretch-project.git
